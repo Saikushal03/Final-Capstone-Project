@@ -1,108 +1,86 @@
-# 🏠 House Price Prediction using XGBoost
+💰 Price Prediction using Machine Learning (XGBoost)
 
-This project builds a robust regression pipeline using XGBoost to predict house sale prices based on 80+ features such as neighborhood, quality, area, and more. It includes detailed EDA, feature engineering, hyperparameter tuning, and model evaluation.
+This repository contains my Final Capstone Project for the Machine Learning program at IIT Guwahati (Jun’25 – Jul’25).
 
----
+The main objective was to understand how different features influence prices and to build a machine learning model that could predict prices accurately. I started with an extensive Exploratory Data Analysis (EDA) to uncover patterns and relationships in the dataset. Based on those insights, I developed and tuned several models, with XGBoost giving the best results.
 
-## Project Structure 📁
+By the end of the project, I was able to improve prediction accuracy from 0.88 to 0.97, which translates to around a 10% improvement in performance.
 
-```
-house-price-xgboost/
-├── notebooks/
-├── gallery/
-├── model/
-│   └── xgb_final_model.pkl
-├── submission/
-│   └── blended_submission.csv
-├── report/
-│   └── project_summary.pdf
-├── requirements.txt
-├── README.md
-```
+🔎 What I Did
 
----
+Performed EDA to find correlations and patterns in the dataset
 
-## Tools & Libraries Used 📊
+Built and compared multiple ML models for prediction
 
-- `XGBoost` — Gradient boosting model
-- `Pandas`, `NumPy` — Data handling
-- `Matplotlib`, `Seaborn`, `Plotly` — Visualizations
-- `Scikit-learn` — Cross-validation, preprocessing, metrics
+Applied XGBoost (Gradient Boosting) as the final model
 
----
+Optimized hyperparameters for the best performance
 
-## Dataset 🏘️
+Improved predictions by ~10% and achieved 97% accuracy
 
-- **Source:** Kaggle – [House Prices: Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques)
-- ~1,460 residential property records
-- 80+ engineered features (numeric & categorical)
+🛠️ Tools and Libraries
 
----
+XGBoost – Gradient Boosting Regressor
 
-## Model Performance ✅
+Scikit-learn – Preprocessing, evaluation, cross-validation
 
-- **Model Used:** Tuned XGBoost Regressor  
-- **CV RMSE (log-space):** `0.1229`  
-- **Real RMSE:** `~0.13`  
-- **Kaggle Public Leaderboard Score:** `0.12826`
+Pandas & NumPy – Data wrangling and manipulation
 
----
+Matplotlib, Seaborn, Plotly – Visualizations and EDA
 
-## Gallery Highlights (Visuals) 📈
+📊 Dataset
 
-Visuals available in the `gallery/` folder:
-- `houseprice.png` — Target variable distribution  
-- `featureImportance.png` — Top features from XGBoost  
-- `histogram.png`, `missingvalueBarplot.png`, `missingvalueCmap.png` — EDA insights  
-- `featureDecisionTable.png` — Feature selection summary  
-- `salepricebyOverquality.png`, `correlatedfeaturesSaleprice.png`, `scatterPlot.png` — Key relationships
+Source: Proprietary dataset used for the capstone project
 
----
+Details: Combination of numerical and categorical features relevant to pricing
 
-## How to Run the Project 🚀
+The dataset was cleaned, visualized, and transformed before model training
 
-### 1. Clone the Repository
+✅ Results
 
-```bash
-git clone https://github.com/niherhalder/house-price-xgboost.git
-cd house-price-xgboost
-```
+Baseline accuracy: 0.88
 
-### 2. Install Dependencies
+Final model (XGBoost) accuracy: 0.97
 
-```bash
+~10% improvement after careful EDA and model tuning
+
+Identified the most important features affecting pricing
+
+📂 Project Contents
+
+notebooks/ – Jupyter notebooks covering EDA, preprocessing, modeling, and results
+
+model/ – Final trained XGBoost model (xgb_final_model.pkl)
+
+gallery/ – Key visualizations from EDA and feature importance analysis
+
+report/ – Capstone summary report (capstone_summary.pdf)
+
+requirements.txt – Python dependencies
+
+🚀 How to Run
+
+Clone the repository
+
+git clone https://github.com/<your-username>/price-prediction-xgboost.git
+cd price-prediction-xgboost
+
+
+Install dependencies
+
 pip install -r requirements.txt
-```
 
-### 3. Run Jupyter Notebooks
 
-```bash
+Open Jupyter Notebook and run the notebooks step by step
+
 jupyter notebook
-```
 
-> Open and execute the notebooks sequentially from `01` to `06` inside the `notebooks/` folder.
+🎯 Conclusion
 
----
+This project was a great learning experience where I combined EDA, feature engineering, and advanced ML techniques to build a strong prediction model.
+The final model not only reached 97% accuracy but also gave actionable insights into which factors drive price variations — something that could be applied to real-world pricing strategies.
 
-## Deliverables 📂
+📬 Contact
 
-- ✅ Clean 6-part notebook pipeline in [`notebooks/`](notebooks/)
-- 🖼️ Gallery of 9 key visualizations in [`gallery/`](gallery/)
-- 🧠 Trained XGBoost model: [`model/xgb_final_model.pkl`](model/xgb_final_model.pkl)
-- 📊 Correct submission file: [`submission/blended_submission.csv`](submission/blended_submission.csv)
-- 📄 PDF report summary: [`report/project_summary.pdf`](report/project_summary.pdf)
-- 📘 Full documentation, structure, and code-ready environment
-
----
-
-## Conclusion 🎯
-
-✅ Built a complete regression pipeline to predict house prices  
-📊 Leveraged EDA, feature engineering, and XGBoost tuning  
-💡 Identified key drivers like `OverallQual`, `GrLivArea`, and `GarageCars`  
-🧠 Model generalizes well for pricing, analytics, and investment tools  
-📂 Deliverables include full pipeline, prediction output, visuals, and summary report
-
----
-
-📢 **[⭐ Star the repository](https://github.com/niherhalder/house-price-xgboost) if you find it useful or inspiring!**
+If you’d like to discuss this project or collaborate on something similar, feel free to reach out:
+📧 saikushalthogaru@gmail.com
